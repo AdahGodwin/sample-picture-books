@@ -1,0 +1,13 @@
+[
+  {
+    "id": "org.example.picture-books",
+    "name": "Old Picture Books",
+    "version": "1.0",
+    "versionCode": 1,
+    "lang": "en",
+    "format": "comic",
+    "file": "picture-books.js",
+    "sha256": "d5e0e48fcfa7982ffbe6bb942caa7a6dcd1fb266c9356fb4c3c9a5908d6f86d2",
+    "hosts": ["commons.wikimedia.org", "thumb.wikimedia.org", "upload.wikimedia.org"]
+  }
+]
